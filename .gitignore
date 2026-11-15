@@ -1,0 +1,63 @@
+# Byte-compiled / optimised
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+
+# Video inputs and output files
+Assets/*.mp4
+Assets/*.avi
+Assets/*.mov
+outputs/
+runs/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Model cache (weights are committed intentionally)
+models/.cache/
+
+# Ultralytics runs
+runs/
+
+# Outputs (regenerated)
+outputs/
+
