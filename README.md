@@ -33,8 +33,8 @@ This system analyses construction-site video footage to:
 ## Project Structure
 
 ```
-p9/
-├── Assets/                          # Input video(s) — do NOT modify
+construction-site-safety-yolo/
+├── Assets/                          # Input video(s), not included in the repo
 │   └── 8965526-uhd_2160_3840_25fps.mp4
 ├── models/                          # YOLO model weights
 │   └── buildvision-hazards-v0.3.pt
@@ -97,6 +97,8 @@ python -c "from huggingface_hub import hf_hub_download; hf_hub_download(repo_id=
 ---
 
 ## Usage
+
+> **Note:** Video files and model weights are not stored in this repository because of their size. Put any construction-site video in an `Assets/` folder (create it if needed) and pass its path with `--source`. The file name below is only an example.
 
 ### Process a video file (save annotated output)
 
@@ -221,4 +223,3 @@ This project uses the model weights as-is for academic/research purposes. The mo
 ## License
 
 This project is for **academic and educational purposes only**. The YOLO model weights are subject to their own licensing terms as specified in the [model repository](https://huggingface.co/constructelligence/construction-site-safety-hazards).
-
